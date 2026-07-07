@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <meta name="author" content="Alejandro Sanz De La Cruz">
+    <meta name="descripcion" content="Pepe's Gourmet ofrece comida gourmet, ensaladas, pastas, pizzas y hamburguesas en Alicante">
+    <title>RTC Proyecto - Landing Page</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="logo" href="#">
+            <img src="assets/logo.svg" alt="Pepe´s Gourmet">
+        </a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="https://www.just-eat.es/restaurants-zahara-poke-elcheelx/menu" target="_blank">Ensaladas</a></li>
+                <li><a href="https://www.just-eat.es/restaurants-infraganti-pizza-elcheelx/menu#pre-order" target="_blank">Pastas</a></li>
+                <li><a href="https://www.just-eat.es/restaurants-kebab-and-pizza-elx/menu" target="_blank">Pizzas</a></li>
+                <li><a href="https://www.just-eat.es/restaurants-mcdonalds-elche-norte-elcheelx/menu?c_id=195b6793-03b8-4666-b38c-84b3f7888ff1" target="_blank">Hamburguesas</a></li>
+            </ul>
+        </nav>
+        <img src="assets/menu.png" class="menu">
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-label">Pepe´s Gourmet</p>
+                <h1>Sabores que convierten cada comida en una experiencia.</h1>
+                <p>
+                    Platos preparados con ingredientes seleccionados y una cocina
+                    pensada para disfrutar sin prisas.
+                </p>
+
+                <a class="primary-button" href="#menu">Ver menú</a>
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu">
+            <div class="section-heading">
+                <p class="section-label">Nuestra selección</p>
+                <h2>Encuentra tu próximo plato favorito</h2>
+            </div>
+
+            <div class="menu-grid">
+                <article class="menu-card" id="ensaladas">
+                    <div class="card-image">
+                        <img src="assets/ensalada01.jpg" alt="Ensalada gourmet">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Ensaladas</h3>
+                        <p>Frescas, equilibradas y llenas de sabor.</p>
+                        <a class="secondary-button" href="#">Ver platos</a>
+                    </div>
+                </article>
+
+                <article class="menu-card" id="pastas">
+                    <div class="card-image">
+                        <img src="assets/pasta01.jpg" alt="Plato de pasta gourmet">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Pastas</h3>
+                        <p>Recetas clásicas con un toque especial.</p>
+                        <a class="secondary-button" href="#">Ver platos</a>
+                    </div>
+                </article>
+
+                <article class="menu-card" id="pizzas">
+                    <div class="card-image">
+                        <img src="assets/pizza01.jpg" alt="Pizza recién horneada">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Pizzas</h3>
+                        <p>Masa artesanal e ingredientes seleccionados.</p>
+                        <a class="secondary-button" href="#">Ver platos</a>
+                    </div>
+                </article>
+
+                <article class="menu-card" id="hamburguesas">
+                    <div class="card-image">
+                        <img src="assets/hamburguesa01.jpg" alt="Hamburguesa gourmet">
+                    </div>
+
+                    <div class="card-content">
+                        <h3>Hamburguesas</h3>
+                        <p>Carne, pan y combinaciones para repetir.</p>
+                        <a class="secondary-button" href="#">Ver platos</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contacto">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p class="section-label">Contacto</p>
+                    <h2>¿Quieres reservar o hacer un pedido?</h2>
+                    <p>
+                        Escríbenos y te responderemos lo antes posible. También puedes
+                        contactarnos por teléfono o redes sociales.
+                    </p>
+
+                    <ul class="contact-details">
+                        <li><strong>Teléfono:</strong> +34 600 000 000</li>
+                        <li><strong>Email:</strong> hola@pepesgourmet.com</li>
+                        <li><strong>Dirección:</strong> Alicante, España</li>
+                        <li><strong>Horario:</strong> Lun - Dom · 13:00 - 23:30</li>
+                    </ul>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" placeholder="¿En qué podemos ayudarte?"
+                            required></textarea>
+                    </div>
+
+                    <button class="primary-button" type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Pepe's Gourmet</h2>
+                <p>
+                    Cocina gourmet preparada con ingredientes seleccionados y mucho sabor.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explora</h3>
+
+                <ul class="footer-links">
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#ensaladas">Ensaladas</a></li>
+                    <li><a href="#pastas">Pastas</a></li>
+                    <li><a href="#pizzas">Pizzas</a></li>
+                    <li><a href="#hamburguesas">Hamburguesas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Información</h3>
+
+                <ul class="footer-links">
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#">Reservas</a></li>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                    <li><a href="#">Política de cookies</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Síguenos</h3>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">Facebook</a>
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="WhatsApp">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Pepe's Gourmet. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f8f8;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header - ontenido principal de la página */
+
+.site-header {
+  min-height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.logo img {
+  width: 48px;
+  display: block;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.nav-list a {
+  color: #050505;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-list a:hover {
+  color: #c59d3d;
+}
+
+.menu {
+    display: none;
+}
+
+.hero {
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  padding: 3rem 7%;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.08)),
+    url("assets/hero.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+  color: white;
+}
+
+.hero-label,
+.section-label {
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.12rem;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin-bottom: 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 1.05;
+}
+
+.hero p:not(.hero-label) {
+  max-width: 520px;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-block;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.primary-button {
+  padding: 0.9rem 1.4rem;
+  background-color: #c59d3d;
+  color: white;
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  background-color: #aa8125;
+}
+
+/* Tarjetas para presentar los platos */
+
+.menu-section {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 5rem 4%;
+}
+
+.section-heading {
+  max-width: 600px;
+  margin-bottom: 2.5rem;
+}
+
+.section-label {
+  color: #a47d24;
+}
+
+.section-heading h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.15;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.menu-card {
+  overflow: hidden;
+  border-radius: 18px;
+  background-color: white;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.card-image {
+  height: 220px;
+  overflow: hidden;
+  background-color: #e7e7e7;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: 1.4rem;
+}
+
+.card-content h3 {
+  margin-bottom: 0.6rem;
+  font-size: 1.35rem;
+}
+
+.card-content p {
+  min-height: 48px;
+  margin-bottom: 1.2rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.secondary-button {
+  padding: 0.65rem 1rem;
+  border: 1px solid #222;
+  color: #222;
+  font-size: 0.9rem;
+}
+
+.secondary-button:hover {
+  background-color: #222;
+  color: white;
+}
+
+
+/* Formulario de contacto */
+
+.contact-section {
+  padding: 5rem 4%;
+  background-color: #ede8dc;
+}
+
+.contact-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.contact-text h2 {
+  margin-bottom: 1rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+}
+
+.contact-text > p:not(.section-label) {
+  margin-bottom: 1.5rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.contact-details {
+  display: grid;
+  gap: 0.8rem;
+  list-style: none;
+  color: #444;
+}
+
+.contact-form {
+  padding: 2rem;
+  border-radius: 18px;
+  background-color: #fff;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d2d2d2;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #c59d3d;
+  border-color: transparent;
+}
+
+/* Footer donde dejar el contenido del pie de página */
+
+.site-footer {
+  padding: 4rem 4% 1.5rem;
+  background-color: #202820;
+  color: #f4f4f4;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.footer-brand h2,
+.footer-column h3 {
+  margin-bottom: 1rem;
+}
+
+.footer-brand h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.7rem;
+}
+
+.footer-brand p {
+  max-width: 300px;
+  color: #faf6f6;
+  line-height: 1.6;
+}
+
+.footer-links {
+  display: grid;
+  gap: 0.7rem;
+  list-style: none;
+}
+
+.footer-links a,
+.social-links a {
+  color: #d9d9d9;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.social-links a:hover {
+  color: #c59d3d;
+}
+
+.social-links {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 3rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid #465046;
+  color: #b8b8b8;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+
+/********** Sección responsive **********/
+
+/* Para el tamaño de una tablet */
+@media (max-width: 1000px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* para móvil */
+@media (max-width: 650px) {
+  .site-header {
+    gap: 1rem;
+  }
+
+  .nav-list {
+   display: none;
+  }
+
+  .menu {
+    display: block;
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero {
+    min-height: 460px;
+    padding: 3rem 1.5rem;
+    background-image:
+      linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.15)),
+      url("assets/hero.jpg");
+  }
+
+  .menu-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .site-footer {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+
+  .footer-bottom {
+    margin-top: 2rem;
+  }
+
+}
